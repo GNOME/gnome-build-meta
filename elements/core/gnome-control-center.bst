@@ -2,9 +2,9 @@ kind: meson
 
 sources:
 - kind: git_repo
-  url: gnome:gnome-control-center.git
-  track: main
-  ref: 51.0-131-g62fd45936cb6a262793d15a0de4172a9201799a8
+  url: gnome_gitlab:ignapk/gnome-control-center.git
+  track: terminal-intent
+  ref: 75139cdf79269f5165a2b1f458b7985957360d94
 - kind: git_module
   url: gnome:libgnome-volume-control.git
   path: subprojects/gvc

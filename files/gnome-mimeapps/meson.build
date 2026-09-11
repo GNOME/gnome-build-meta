@@ -13,3 +13,7 @@ custom_target(
   install_dir: get_option('datadir') / 'applications'
 )
 
+install_data('intentapps.list',
+  install_dir: get_option('datadir') / 'applications',
+)
+

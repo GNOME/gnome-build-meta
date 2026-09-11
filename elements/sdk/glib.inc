@@ -1,8 +1,8 @@
 sources:
 - kind: git_repo
-  url: gnome:glib.git
-  track: main
-  ref: 2.91.0-22-g8bb3cbf002f6de6768bfd84b3bf7e7d810bfba68
+  url: gnome_gitlab:ignapk/glib.git
+  track: terminal-intent-sandboxed
+  ref: 2ffe20ecd1f47372e2bf2413d4a781a55e3f833d
 - kind: git_module
   url: gnome:gvdb.git
   path: subprojects/gvdb

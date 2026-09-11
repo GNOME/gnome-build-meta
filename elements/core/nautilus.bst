@@ -2,9 +2,9 @@ kind: meson
 
 sources:
 - kind: git_repo
-  url: gnome:nautilus.git
-  track: main
-  ref: 51.0.1-393-gdf2a35d2981fa171bf96164c5f8b6552a545bb29
+  url: gnome_gitlab:ignapk/nautilus.git
+  track: terminal-intent
+  ref: a22feeeda60670646580da223938e40e0811c820
 # please keep in sync with https://gitlab.gnome.org/GNOME/nautilus/-/blob/main/subprojects/libgxdp.wrap
 - kind: git_repo
   url: gnome:libgxdp.git

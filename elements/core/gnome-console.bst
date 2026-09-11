@@ -2,9 +2,9 @@ kind: meson
 
 sources:
 - kind: git_repo
-  url: gnome:console.git
-  track: main
-  ref: 51.0-14-g860c443ef33fafa053148d1a8bc1dea9a507a238
+  url: gnome_gitlab:ignapk/console.git
+  track: terminal-intent
+  ref: 93d0c2cd167fbbfac1b6758979a02165276167cb
 
 build-depends:
 - (@): include/gcc-for-recc.yml
