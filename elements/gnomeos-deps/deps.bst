@@ -2,6 +2,7 @@ kind: stack
 
 depends:
 - core-deps/boltd.bst
+- core-deps/evolution-ews.bst
 - core-deps/phodav.bst
 - core-deps/systemd-hwdb.bst
 - core-deps/xdg-desktop-portal-gnome.bst
