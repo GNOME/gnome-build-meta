@@ -247,7 +247,7 @@ fi
 BST_OPTIONS=(-o arch ${ARCH})
 
 if [ "${interactive+set}" != set ]; then
-    BST_OPTIONS+=(--no-interactive)
+    BST_OPTIONS+=(--on-error continue)
 fi
 
 if [ "${nostrict-}" = 1 ]; then
