@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gitlab:graphviz/graphviz.git
   track: '*.*'
-  ref: 16.1.1-0-gb2a4eced3016a11a35020ebf8454c762745a4f8c
+  ref: 16.1.3-0-g31c6e755eec2dab1fdc048e9ba6b03be920b8e7a
 
 build-depends:
 - freedesktop-sdk.bst:components/bison.bst

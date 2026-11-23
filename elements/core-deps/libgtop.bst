@@ -1,8 +1,8 @@
 kind: autotools
 sources:
 - kind: tar
-  url: gnome_downloads:libgtop/2.41/libgtop-2.41.3.tar.xz
-  ref: 775676df958e2ea2452f7568f28b2ea581063d312773dd5c0b7624c1b9b2da8c
+  url: gnome_downloads:libgtop/2.41/libgtop-2.41.5.tar.xz
+  ref: e23e58345c8cd4db99138ca4fd68ea9030f8f68f74cca9d5a88dd480e5d42482
 build-depends:
 - sdk/gobject-introspection.bst
 - sdk/gtk-doc.bst

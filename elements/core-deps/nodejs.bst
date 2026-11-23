@@ -4,7 +4,9 @@ sources:
 - kind: git_repo
   url: github:nodejs/node.git
   track: 'v*'
-  ref: v27.0.0-alpha.0.1.1-0-g6c7c89331d062a47d6fe3d16b3c00e4a3145826d
+  exclude:
+  - '*alpha*'
+  ref: v26.14.0-0-g193c052e408b17c35a6c867858c16bcdfe89f5da
 
 build-depends:
 - freedesktop-sdk.bst:components/gyp.bst

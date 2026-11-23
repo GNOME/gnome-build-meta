@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:stefanberger/libtpms.git
   track: 'v*'
-  ref: v0.10.2-0-g03ff2481e133540be3b3ffe3daa1483d2a73d967
+  ref: v0.10.3-0-ge09759c53e2184f5a4865f21aa03ef7036e29bbb
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

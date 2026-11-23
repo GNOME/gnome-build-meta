@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:gnome-shell/50/gnome-shell-50.6.tar.xz
-  ref: e9ad99948c7f50eb4f6b307b241b5e60ad8383aeddf908139e4601dc46637ae2
+  url: gnome_downloads:gnome-shell/50/gnome-shell-50.7.tar.xz
+  ref: f240f812a371cac2c92273d190607c817ae48741f7a1bb50100ab9f3eab12002
 - kind: patch
   path: patches/gnome-shell/launch-installer.patch
 

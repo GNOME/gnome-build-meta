@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:freeswitch/sofia-sip.git
   track: 'v*'
-  ref: v1.13.19-0-g6dce59d35535e6dd3945c7b0f76dbf1ba884202d
+  ref: v1.13.20-0-g32d723dd1877f00ac8fa119b2544a97c460593e2
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

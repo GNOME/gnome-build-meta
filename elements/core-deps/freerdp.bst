@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:freerdp/freerdp.git
   track: '*.*.*'
-  ref: 3.33.1-0-g65bcca1913a28cbdd7eb913599f692bd2b707991
+  ref: 3.34.2-0-gf7bb5b712d625c4213db35ec2b3d2688cf971ff7
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-cmake.bst
 

@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:gnome-boxes/50/gnome-boxes-50.0.tar.xz
-  ref: fd6a5de18d1090946ca99f1f5a34aa3e15dc8183f6a72226e8d1504a13672d67
+  url: gnome_downloads:gnome-boxes/50/gnome-boxes-50.1.tar.xz
+  ref: e4949fdcbbd5b004bb0eea6c340b4aef41876b60e98bd84779366f3ad3a0677b
 build-depends:
 - sdk/vala.bst
 - freedesktop-sdk.bst:components/desktop-file-utils.bst

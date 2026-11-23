@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:mutter/50/mutter-50.6.tar.xz
-  ref: abed98ed9c46934a0f761ba8c28a055305b99b4855e44c8273f881da7189bc9c
+  url: gnome_downloads:mutter/50/mutter-50.7.tar.xz
+  ref: 464d1dc85917105fb0cba7de367ea9a7ee3718fcd0e23e2be2ab9132d46c1d55
 build-depends:
 - core-deps/python-argcomplete.bst
 - core-deps/python-dbusmock.bst

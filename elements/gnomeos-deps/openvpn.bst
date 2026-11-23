@@ -8,7 +8,7 @@ sources:
   - '*rc*'
   - '*beta*'
   - '*alpha*'
-  ref: v2.7.9-0-g7b60c2aa34992639691e3a2d651fe27301e2e9d5
+  ref: v2.7.10-0-gfa51f369c51806271a75be813169e368dc13885d
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

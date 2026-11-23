@@ -1,8 +1,8 @@
 kind: autotools
 sources:
 - kind: tar
-  url: gnome_downloads:libgsf/1.14/libgsf-1.14.60.tar.xz
-  ref: 83e12c36a099a8a7019bf425e2c24af66eeb2ef5874251e694431a07d9805dae
+  url: gnome_downloads:libgsf/1.14/libgsf-1.14.61.tar.xz
+  ref: 59698b8fdf3db2dae03bb492826168dd9073ff762ccc11e980306aabe97087aa
 build-depends:
 - sdk/gobject-introspection.bst
 - sdk/gtk-doc.bst
