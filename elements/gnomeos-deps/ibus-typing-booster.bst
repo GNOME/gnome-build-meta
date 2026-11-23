@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:mike-fabian/ibus-typing-booster.git
   track: '*.*'
-  ref: 2.31.5-0-g417dd9fbb0ae1f917e825630f7b5b1588627dda8
+  ref: 2.31.6-0-gcdb932cca9510ec563dc97882d9fc8a93505ac11
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

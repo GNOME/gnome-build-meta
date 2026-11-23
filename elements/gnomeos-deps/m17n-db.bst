@@ -6,7 +6,7 @@ sources:
   track: 'REL-*'
   exclude:
   - '*alpha*'
-  ref: REL-1.8.15-0-g26ebccb06124ada82a98e5febbf84c7c95dccfa4
+  ref: REL-1-8-20-0-g69cee0f7e7d014aa46bb1d304dfcaa2a9800a7d8
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-autotools.bst

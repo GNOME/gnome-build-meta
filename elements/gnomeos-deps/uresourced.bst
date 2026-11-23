@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: freedesktop:benzea/uresourced.git
   track: 'v*'
-  ref: v0.5.5-0-g3fab695d9cfed98d3b07666a4eb0c19c3361d544
+  ref: v0.5.6-0-g9ff8be39ed5f27b973990313ba63a1208ccab922
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-meson.bst
