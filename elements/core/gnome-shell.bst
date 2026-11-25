@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:gnome-shell/51/gnome-shell-51.1.tar.xz
-  ref: c1eb08d9651a567ed5d9b2791371f1898e657cf45e75e1d88adefbab807977d6
+  url: gnome_downloads:gnome-shell/51/gnome-shell-51.2.tar.xz
+  ref: 70c9439d8f1956acafa92e301c3d95f4f113757db2c1273561d046d2eb5f5399
 - kind: git_repo
   url: gnome:libgnome-volume-control.git
   directory: subprojects/gvc

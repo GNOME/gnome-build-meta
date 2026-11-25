@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:kmscon/libtsm.git
   track: 'v*'
-  ref: v4.8.0-0-gef2365d0f9f1a370d721a82470d69c3646fe97f0
+  ref: v4.8.1-0-g88f335f02f8706054e3ac073f9e8629b079338ab
 
 build-depends:
 - (@): include/gcc-for-recc.yml

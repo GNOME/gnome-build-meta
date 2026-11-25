@@ -2,8 +2,8 @@ kind: cmake
 
 sources:
 - kind: tar
-  url: gnome_downloads:evolution-data-server/3.62/evolution-data-server-3.62.1.tar.xz
-  ref: b75c823445d7d30bca797eee929809e8d389abbb8d471f68ae2af60972779f26
+  url: gnome_downloads:evolution-data-server/3.62/evolution-data-server-3.62.2.tar.xz
+  ref: 7872fc206b682e8fd8899bb251ad8790704f7b84f3bade48700051333573253d
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/cmake.bst

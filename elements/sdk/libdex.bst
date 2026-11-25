@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:libdex/1.2/libdex-1.2.0.tar.xz
-  ref: 69f5b244c21f6402831c3ab8af85a01772f72fb118677388436f12f32bfb06d9
+  url: gnome_downloads:libdex/1.2/libdex-1.2.1.tar.xz
+  ref: 04097471d43fa726de39174f550a4a05470c5b063403a84a6fb43238986cba6f
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/meson.bst

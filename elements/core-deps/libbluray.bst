@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: videolan:libbluray.git
   track: '*.*.*'
-  ref: 1.5.1-0-ga24f4fad4d62893de647abc8671397747b2359dd
+  ref: 1.5.2-0-g9a9f9c7c10c911dcf5bb95548947b5047c72159d
 - kind: git_module
   url: videolan:libudfread.git
   path: contrib/libudfread

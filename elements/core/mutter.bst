@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:mutter/51/mutter-51.1.tar.xz
-  ref: 0d311d87901dbcb94518fb89304febe30852ce5d8a4befa9f87e85c68eceefde
+  url: gnome_downloads:mutter/51/mutter-51.2.tar.xz
+  ref: 6dbdcb65e7ee8b7821ca97875347d804ba9207720169eba307a321f025181b3d
 - kind: git_repo
   url: gnome:gvdb.git
   directory: subprojects/gvdb

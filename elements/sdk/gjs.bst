@@ -2,8 +2,8 @@ kind: meson
 
 sources:
 - kind: tar
-  url: gnome_downloads:gjs/1.90/gjs-1.90.1.tar.xz
-  ref: 05ceaa80f48e3782e5c44938572fad863e02b8c4a6c55657a99aa81db8ce9efa
+  url: gnome_downloads:gjs/1.90/gjs-1.90.2.tar.xz
+  ref: f52c8e3d4185a6436dde44f9f2311684c9afa7eb68a5b2a98e3355343ba6f261
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/meson.bst
