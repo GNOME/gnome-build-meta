@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:fwupd/fwupd-efi.git
   track: '*.*'
-  ref: 1.8-0-g8572a93e81e7110b88445d1907fdd73982557347
+  ref: 1.9-0-gffeaa10aed8e91f5b8feaefc51faf71b3d034fd3
 
 build-depends:
 - (@): include/gcc-for-recc.yml
@@ -21,3 +21,9 @@ variables:
   meson-local: >-
     -Defi_sbat_distro_id="gnome-os"
     -Defi_sbat_distro_pkgname="fwupd-efi"
+
+environment:
+  # Don't use the RECC wrapper
+  # See https://gcc.gnu.org/bugzilla/show_bug.cgi?id=108108#c5
+  # fwupd-efi has identical .h files in efi/mock-include/ that trip up RECC
+  PATH: /usr/bin

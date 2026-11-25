@@ -6,7 +6,7 @@ sources:
   track: 'REL-*'
   exclude:
   - '*alpha*'
-  ref: REL-1-8-16-0-ge1721339a8a0c220ea28707d3e9c0c2095bca6b7
+  ref: REL-1-8-20-0-g69cee0f7e7d014aa46bb1d304dfcaa2a9800a7d8
 
 build-depends:
 - (@): include/gcc-for-recc.yml
