@@ -10,30 +10,39 @@ project = gitlab.projects.get(os.environ["CI_PROJECT_ID"])
 mr = project.mergerequests.get(os.environ["CI_MERGE_REQUEST_IID"])
 
 with open(sys.argv[1], "r") as f:
-    primary_diff = f.read().strip()
-
-override_comment = ""
-with open(sys.argv[2], "r") as f:
-    override_diff = f.read().strip()
-if len(override_diff) > 0:
-    override_comment = f"""\
-There are also some mime type associations that would have changed, had the
-mime type not been overridden in `files/gnome-mimeapps/quirks.toml`. Please
-review these changes to ensure that the manual overrides are not out of date.
-
+    primary_mimeapps_diff = f.read().strip()
+if len(primary_mimeapps_diff) > 0:
+    primary_mimeapps_comment = f"""\
+Changes to [default mimeapps.list](https://gitlab.gnome.org/GNOME/gnome-session/-/blob/main/data/gnome-mimeapps.list):
 ```patch
-{override_diff}
+{primary_mimeapps_diff}
 ```
 """
 
-comment = f"""\
-This merge request changed the contents of GNOME's
-[default mimeapps.list](https://gitlab.gnome.org/GNOME/gnome-session/-/blob/main/data/gnome-mimeapps.list)!
-Please review the following changes to ensure that they make sense.
-
+override_comment = ""
+with open(sys.argv[2], "r") as f:
+    override_mimeapps_diff = f.read().strip()
+if len(override_mimeapps_diff) > 0:
+    override_mimeapps_comment = f"""\
+For mime types:
 ```patch
-{primary_diff}
+{override_mimeapps_diff}
 ```
+"""
+
+if len(override_mimeapps_diff) > 0:
+    override_comment = f"""\
+There are also some associations that would have changed, had they
+not been overridden in `files/gnome-defaultapps/quirks.toml`. Please
+review these changes to ensure that the manual overrides are not out of date.
+
+{override_mimeapps_comment}
+"""
+
+comment = f"""\
+This merge request changed the contents of GNOME's default mime type and/or intent associations. Please review the following changes to ensure that they make sense.
+
+{primary_mimeapps_comment}
 
 {override_comment}
 
@@ -42,7 +51,7 @@ gnome-session to propagate these changes there
 """
 
 fingerprint = hashlib.sha256(comment.encode()).hexdigest()
-stamp = f"<!-- mimeapps-bot {fingerprint} -->"
+stamp = f"<!-- defaultapps-bot {fingerprint} -->"
 comment = f"{stamp}\n\n{comment}"
 
 # First, check for existing open note and update it
@@ -51,7 +60,7 @@ for discussion in mr.discussions.list(iterator=True):
     notes = ListMixin.list(discussion.notes)
     note = notes[0]
 
-    if "<!-- mimeapps-bot" in note.body:
+    if "<!-- defaultapps-bot" in note.body:
 
         if stamp in note.body:
             print("Note is up to date!")

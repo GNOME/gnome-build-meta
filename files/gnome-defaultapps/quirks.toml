@@ -2,7 +2,9 @@
 heading = """
 # Maintained by gnome-build-meta. DO NOT EDIT!
 #
-# Upstream changes can be made at https://gitlab.gnome.org/GNOME/gnome-build-meta/-/blob/master/files/gnome-mimeapps/quirks.toml
+# Upstream changes can be made at https://gitlab.gnome.org/GNOME/gnome-build-meta/-/blob/master/files/gnome-defaultapps/quirks.toml
+"""
+extra_heading_mimeapps = """
 # Downstream changes can be easily applied with https://gitlab.gnome.org/heftig/gnome-mimeapps
 """
 

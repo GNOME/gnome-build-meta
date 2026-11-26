@@ -34,20 +34,21 @@ else
 fi
 
 if cmp gnome-mimeapps.list gnome-session/data/gnome-mimeapps.list; then
-    # Mimeapps didn't change, so there's nothing to do!
+    # No file was changed, so there's nothing to do!
     exit 0;
 fi
 
 if [ -n "${CI_MERGE_REQUEST_IID-}" ]; then
-    (diff -d -U0 gnome-session/data/gnome-mimeapps.list gnome-mimeapps.list || true) > primary.diff
-    sed -i -e '1,3d' -e '/@@/s/.*//' primary.diff
-    sed -e '/[+-]#OVERRIDE/!d' -e 's/#OVERRIDE //' primary.diff > override.diff
-    sed -i '/[+-]#OVERRIDE/d' primary.diff
-    python3 $CI_PROJECT_DIR/.gitlab-ci/scripts/ci-bot-comment-mimeapps.py primary.diff override.diff
+    (diff -d -U0 gnome-session/data/gnome-mimeapps.list gnome-mimeapps.list || true) > primary_mimeapps.diff
+    sed -i -e '1,3d' -e '/@@/s/.*//' primary_mimeapps.diff
+    sed -e '/[+-]#OVERRIDE/!d' -e 's/#OVERRIDE //' primary_mimeapps.diff > override_mimeapps.diff
+    sed -i '/[+-]#OVERRIDE/d' primary_mimeapps.diff
+    python3 $CI_PROJECT_DIR/.gitlab-ci/scripts/ci-bot-comment-defaultapps.py \
+        primary_mimeapps.diff override_mimeapps.diff
 fi
 
 cd gnome-session
-git switch -c gnome-os-bot/update-mimeapps
+git switch -c gnome-os-bot/update-defaultapps
 
 rm data/gnome-mimeapps.list
 cp ../gnome-mimeapps.list data/gnome-mimeapps.list
@@ -60,7 +61,7 @@ GNOME's default mime type associations changed in
 $CI_PROJECT_URL/-/commit/$CI_COMMIT_SHA
 EOF
 
-git show
+git show main..
 
 if [ "$CI_COMMIT_REF_NAME" == "$CI_DEFAULT_BRANCH" ]; then
     git push \
