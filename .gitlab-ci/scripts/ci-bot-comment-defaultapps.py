@@ -19,6 +19,16 @@ Changes to [default mimeapps.list](https://gitlab.gnome.org/GNOME/gnome-session/
 ```
 """
 
+with open(sys.argv[3], "r") as f:
+    primary_intentapps_diff = f.read().strip()
+if len(primary_intentapps_diff) > 0:
+    primary_intentapps_comment = f"""\
+Changes to [default intentapps.list](https://gitlab.gnome.org/GNOME/gnome-session/-/blob/main/data/gnome-intentapps.list):
+```patch
+{primary_intentapps_diff}
+```
+"""
+
 override_comment = ""
 with open(sys.argv[2], "r") as f:
     override_mimeapps_diff = f.read().strip()
@@ -30,19 +40,33 @@ For mime types:
 ```
 """
 
-if len(override_mimeapps_diff) > 0:
+with open(sys.argv[4], "r") as f:
+    override_intentapps_diff = f.read().strip()
+if len(override_intentapps_diff) > 0:
+    override_intentapps_comment = f"""\
+For intents:
+```patch
+{override_intentapps_diff}
+```
+"""
+
+if len(override_mimeapps_diff) + len(override_intentapps_diff) > 0:
     override_comment = f"""\
 There are also some associations that would have changed, had they
 not been overridden in `files/gnome-defaultapps/quirks.toml`. Please
 review these changes to ensure that the manual overrides are not out of date.
 
 {override_mimeapps_comment}
+
+{override_intentapps_comment}
 """
 
 comment = f"""\
 This merge request changed the contents of GNOME's default mime type and/or intent associations. Please review the following changes to ensure that they make sense.
 
 {primary_mimeapps_comment}
+
+{primary_intentapps_comment}
 
 {override_comment}
 
