@@ -25,6 +25,10 @@ skip_apps = [
 [incubating]
 
 [override]
+#EX:"org.freedesktop.UnscopedIntent" = ["org.gnome.App1", "org.gnome.App2"]
+#EX:"org.freedesktop.ScopedIntent"."some_scope" = "org.gnome.SomeHandler"
+
+[override.mimeapps]
 # Baobab can open directories and alphabetically comes before Nautilus. Also,
 # it doesn't make sense to ever default to Baobab as a file browser, even without
 # Nautilus installed.
@@ -60,3 +64,7 @@ skip_apps = [
 # dropped once there's a Disks release > 46.x
 "application/x-raw-disk-image" = ["gnome-disk-image-writer", "gnome-disk-image-mounter"]
 "application/x-raw-disk-image-xz-compressed" = ["gnome-disk-image-writer", "gnome-disk-image-mounter"]
+
+#EX:[override."org.example.ScopedIntent"]
+#EX:"some_scope" = "org.gnome.SomeHandler"
+#EX:"some_other_scope" = "org.gnome.SomeOtherHandler"
