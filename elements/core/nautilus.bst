@@ -5,11 +5,10 @@ sources:
   url: gnome:nautilus.git
   track: main
   ref: 51.0.1-395-g244bb49cedaee3bfc5318f8b88eec29a48517aec
-# please keep in sync with https://gitlab.gnome.org/GNOME/nautilus/-/blob/main/subprojects/libgxdp.wrap
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:libgxdp.git
-  ref: df896e3412b749947bc6f62a91a1aac8e6b6d19b
-  directory: subprojects/libgxdp
+  ref: 528966b82cfb8c276319aa1436d424b949a274e0
+  name: libgxdp
 
 build-depends:
 - (@): include/gcc-for-recc.yml

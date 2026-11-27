@@ -9,12 +9,9 @@ sources:
   url: gnome:libgnome-volume-control.git
   path: subprojects/gvc
   ref: d2442f455844e5292cb4a74ffc66ecc8d7595a9f
-# FIXME: This needs to be kept in sync with the wrap file ideally,
-# but this will do for now
-# https://gitlab.gnome.org/GNOME/gnome-control-center/-/blob/main/subprojects/libgxdp.wrap
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:libgxdp.git
-  directory: subprojects/libgxdp
+  name: libgxdp
   ref: df896e3412b749947bc6f62a91a1aac8e6b6d19b
 
 build-depends:

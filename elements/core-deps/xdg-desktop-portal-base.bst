@@ -44,15 +44,11 @@ sources:
   - channel == "stable":
       track: 1.[0-8][02468].*
   ref: 1.22.0-258-gc00a32b7a3d136d7e86e8beb494867eb0babe9a5
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:libglnx.git
-  directory: subprojects/libglnx
-  # Meson wrap file
-  # https://github.com/flatpak/xdg-desktop-portal/blob/main/subprojects/libglnx.wrap
+  name: libglnx
   ref: ff64d52116ae74f0d25e24f089db28921ea171ff
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:gvdb.git
-  directory: subprojects/gvdb
-  # meson wrap file
-  # https://github.com/flatpak/xdg-desktop-portal/blob/main/subprojects/gvdb.wrap
+  name: gvdb
   ref: c6f2359cc1d00f16e0a0e2527fa0bc1882b8b5ab

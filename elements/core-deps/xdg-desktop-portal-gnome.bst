@@ -5,10 +5,9 @@ sources:
   url: gnome:xdg-desktop-portal-gnome.git
   track: main
   ref: 51.0-7-ga30ae2ecabcb6c6668c9c045826b7fd88cd8e41d
-# FIXME: should be kept in sync manually until we have a wrap plugin
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:libgxdp.git
-  directory: subprojects/libgxdp
+  name: libgxdp
   ref: df896e3412b749947bc6f62a91a1aac8e6b6d19b
 
 build-depends:

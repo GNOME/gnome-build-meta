@@ -9,17 +9,13 @@ sources:
   - channel == "stable":
       track: 1.[0-8][02468].*
   ref: 1.19.2-102-g73519c296405fbc5bdb2e8077cc63d80b9f906e6
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:libglnx.git
-  directory: subprojects/libglnx
-  # Meson wrap file
-  # https://github.com/flatpak/flatpak/blob/main/subprojects/libglnx.wrap
+  name: libglnx
   ref: c18b9671443c4098ee734f04184808632ece154c
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome_gitlab:alexl/variant-schema-compiler.git
-  directory: subprojects/variant-schema-compiler
-  # meson wrap file
-  # https://github.com/flatpak/flatpak/blob/main/subprojects/variant-schema-compiler.wrap
+  name: variant-schema-compiler
   ref: 4c18b9ef404bb97ba4cfd1312f9de7cffea62334
 
 build-depends:

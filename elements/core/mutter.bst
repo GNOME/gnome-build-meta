@@ -5,11 +5,9 @@ sources:
   url: gnome:mutter.git
   track: main
   ref: 51.1-136-gd444f1eb79a3cb434f76b61cf1789c1daed901b1
-# FIXME: Keep this in sync with the repo until we can use wraps as sources
-# https://gitlab.gnome.org/GNOME/mutter/-/blob/main/subprojects/gvdb.wrap?ref_type=heads
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:gvdb.git
-  directory: subprojects/gvdb
+  name: gvdb
   ref: b54bc5da25127ef416858a3ad92e57159ff565b3
 
 build-depends:

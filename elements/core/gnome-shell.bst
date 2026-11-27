@@ -5,18 +5,13 @@ sources:
   url: gnome:gnome-shell.git
   track: main
   ref: 51.1-57-ge79347180b3b4643e7d633ef0cc7fa5452d4e502
-# FIXME: Keep this in sync with the repo until we can use wraps as sources
-# https://gitlab.gnome.org/GNOME/gnome-shell/-/blob/main/subprojects/gvc.wrap?ref_type=heads
-#
-# Shell dropped the git submodule and it's only using the meson wrap now
-# https://gitlab.gnome.org/GNOME/gnome-shell/-/commit/5649ad6752f0d1fa6f9f580d90b3784c699e4a1f
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:libgnome-volume-control.git
-  directory: subprojects/gvc
-  ref: d2442f455844e5292cb4a74ffc66ecc8d7595a9f
-- kind: git_repo
+  name: gvc
+  ref: 0a4eda0cdc2deb352bebc70ec697c42af46094e4
+- kind: meson_wrap_git
   url: gnome:libshew.git
-  directory: subprojects/libshew
+  name: libshew
   ref: d16afc40412b565d2bbecf80335f54a19a978009
 
 build-depends:

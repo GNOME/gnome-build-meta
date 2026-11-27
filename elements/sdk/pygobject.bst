@@ -5,20 +5,14 @@ sources:
   url: gnome:pygobject.git
   track: main
   ref: 3.59.0-6-gd6ed9b633d1e40c64b8aab8094ae5fbb6724043d
-# FIXME: Keep this in sync with the repo until we can use wraps as sources
-#
-# https://gitlab.gnome.org/GNOME/pygobject/-/blob/main/subprojects/gobject-introspection-tests.wrap
-- kind: git_repo
+- kind: meson_wrap_git
   url: gnome:gobject-introspection-tests.git
-  directory: subprojects/gobject-introspection-tests
-  ref: ddd662bb9cdc29f047b239789fb7e56e68fa66bb
-# FIXME: Keep this (plus the patching below) in sync with the repo until we can use wraps as sources
-#
-# https://gitlab.gnome.org/GNOME/pygobject/-/blob/main/subprojects/pythoncapi-compat.wrap
-- kind: git_repo
+  name: gobject-introspection-tests
+  ref: 702a3040905140c66216f98bdc9cdd62f82c2c6b
+- kind: meson_wrap_git
   url: github:python/pythoncapi-compat.git
-  directory: subprojects/pythoncapi-compat
-  ref: 22811c3f0e69908894d2bd724f572b32667f2141
+  name: pythoncapi-compat
+  ref: b8fe76f597af6593dfcb43a6dd388bab98938b91
 
 build-depends:
 - (@): include/gcc-for-recc.yml
