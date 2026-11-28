@@ -39,6 +39,18 @@ variables:
 public:
   bst:
     split-rules:
+      vm-only:
+        (>):
+        - '%{bindir}/k5srvutil'
+        - '%{bindir}/kadmin.local'
+        - '%{bindir}/kadmind'
+        - '%{bindir}/kdb5_util'
+        - '%{bindir}/kprop'
+        - '%{bindir}/kpropd'
+        - '%{bindir}/kproplog'
+        - '%{bindir}/krb5kdc'
+        - '%{libdir}/krb5/plugins/kdb'
+        - '%{libdir}/krb5/plugins/kdb/**'
       devel:
         (>):
         - '%{libdir}/libgssapi_krb5.so'
