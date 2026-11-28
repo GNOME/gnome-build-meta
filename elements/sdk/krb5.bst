@@ -53,6 +53,15 @@ public:
         - '%{libdir}/krb5/plugins/kdb/**'
       devel:
         (>):
+        - '%{bindir}/gss-client'
+        - '%{bindir}/gss-server'
+        - '%{bindir}/krb5-send-pr'
+        - '%{bindir}/sclient'
+        - '%{bindir}/sim_client'
+        - '%{bindir}/sim_server'
+        - '%{bindir}/sserver'
+        - '%{bindir}/uuclient'
+        - '%{bindir}/uuserver'
         - '%{libdir}/libgssapi_krb5.so'
         - '%{libdir}/libgssrpc.so'
         - '%{libdir}/libk5crypto.so'
