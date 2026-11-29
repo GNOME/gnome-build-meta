@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:pygobject.git
   track: main
-  ref: 3.59.0-3-g1c11fe2ab414c4df1d33de214e829373486d3e2e
+  ref: 3.59.0-6-gd6ed9b633d1e40c64b8aab8094ae5fbb6724043d
 # FIXME: Keep this in sync with the repo until we can use wraps as sources
 #
 # https://gitlab.gnome.org/GNOME/pygobject/-/blob/main/subprojects/gobject-introspection-tests.wrap

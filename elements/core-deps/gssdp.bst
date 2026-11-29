@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gssdp.git
   track: master
-  ref: gssdp-1.6.6-4-gbbf59cace0b8f97a3514b665bef65ff83be8e510
+  ref: gssdp-1.6.6-5-g6673e202c25ca49ae548e8483ac6bbb282039ab5
 
 build-depends:
 - (@): include/gcc-for-recc.yml
