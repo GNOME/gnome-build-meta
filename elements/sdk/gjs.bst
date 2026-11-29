@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gjs.git
   track: master
-  ref: 1.89.90-138-g0e51cc9c3ca46fd11e0550eca76e154d019064c9
+  ref: 1.89.90-144-ge54492ac666eb0653576ca8a78ba3ff82ce9a8c3
 - kind: git_module
   url: gnome:gobject-introspection-tests.git
   path: subprojects/gobject-introspection-tests

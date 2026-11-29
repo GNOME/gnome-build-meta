@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-music.git
   track: main
-  ref: 51.0-50-gb126b19cb111fdeef9d5e96b7873aaae1ddb5276
+  ref: 51.0-51-g58370ece38135255357d21b0583e73ca36df7ad7
 
 build-depends:
 - (@): include/gcc-for-recc.yml
