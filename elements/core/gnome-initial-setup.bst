@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-initial-setup.git
   track: main
-  ref: 51.rc-33-gc93b22dbae2d862dc54e653e5aa267ec05109132
+  ref: 51.rc-34-g5c5ff4bc72a02b789c124daccd3ee885c04b14a8
 
 build-depends:
 - (@): include/gcc-for-recc.yml

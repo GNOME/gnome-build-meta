@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:snapshot.git
   track: main
-  ref: 51.0-10-g9a419de94a4e5b5932bd0d6df07d13f8258a59d7
+  ref: 51.0-12-g195e7368b58047853414b0ec6c12efba293254b3
 - kind: cargo2
   ref:
   - kind: registry

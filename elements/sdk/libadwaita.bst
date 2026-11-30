@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libadwaita.git
   track: main
-  ref: 1.10.0-37-g39fff6661b28cce7b332ad5692b4efb21967d50d
+  ref: 1.10.0-38-g7d94390de765e03125bf85d5825f42b297cbb824
 
 build-depends:
 - (@): include/gcc-for-recc.yml
