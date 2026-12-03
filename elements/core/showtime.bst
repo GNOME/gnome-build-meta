@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:showtime.git
   track: main
-  ref: 50.0-143-gff83222bb00c5423c94823d95d683de1767d12b7
+  ref: 50.0-145-gc940d189b08d0335281b0b7ee62c93f5f8fbf8b3
 
 build-depends:
 - (@): include/gcc-for-recc.yml

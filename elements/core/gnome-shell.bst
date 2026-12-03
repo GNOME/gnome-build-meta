@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-shell.git
   track: main
-  ref: 51.1-48-gde814c1b1c6248cbe469a6c655e4d600864d34e8
+  ref: 51.1-57-ge79347180b3b4643e7d633ef0cc7fa5452d4e502
 # FIXME: Keep this in sync with the repo until we can use wraps as sources
 # https://gitlab.gnome.org/GNOME/gnome-shell/-/blob/main/subprojects/gvc.wrap?ref_type=heads
 #

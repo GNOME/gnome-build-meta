@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gsettings-desktop-schemas.git
   track: main
-  ref: 51.0-13-gb7c009e73dab7095372e399d8e33e9f1b282ee89
+  ref: 51.0-14-gef29d5410dd2b7b5c06832da03a1ff6548be2ae1
 
 build-depends:
 - (@): include/gcc-for-recc.yml

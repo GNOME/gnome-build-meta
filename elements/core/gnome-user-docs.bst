@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-user-docs.git
   track: master
-  ref: 51.0-30-g532a33de7e38797190c29c69b2a4c2fa42658c96
+  ref: 51.0-34-g2660772cdce0352fd9b87d0c7ff992dae22113b8
 
 build-depends:
 - (@): include/gcc-for-recc.yml

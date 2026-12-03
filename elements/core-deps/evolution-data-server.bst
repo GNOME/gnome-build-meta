@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:evolution-data-server.git
   track: master
-  ref: 3.62.0-92-ga90b96362f52ae92483216904eb26966a84318d7
+  ref: 3.62.0-93-g5f41295eca1d8b1acc26c32d65bbffe27b484ec4
 
 build-depends:
 - (@): include/gcc-for-recc.yml

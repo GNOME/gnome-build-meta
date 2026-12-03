@@ -2,7 +2,7 @@ sources:
 - kind: git_repo
   url: gnome:glycin.git
   track: main
-  ref: 2.2.1-91-ge2ea3b32a8dcadfe25795971c34d164804e6f998
+  ref: 2.2.1-111-gd70bad5dd51ca349b60b1a3eea14aebf6dd2f337
 - kind: cargo2
   ref:
   - kind: registry
@@ -73,10 +73,6 @@ sources:
     name: async-fs
     version: 2.2.0
     sha: 8034a681df4aed8b8edbd7fbe472401ecf009251c8b40556b304567052e294c5
-  - kind: registry
-    name: async-global-executor
-    version: 3.1.0
-    sha: 13f937e26114b93193065fd44f507aa2e9169ad0cdabbb996920b1fe1ddea7ba
   - kind: registry
     name: async-io
     version: 2.6.0
@@ -399,16 +395,12 @@ sources:
     sha: 2d6d3cde68c518367be28956066ddfef33813991b77a55005a69dae04bf3b10b
   - kind: registry
     name: futures-sink
-    version: 0.3.33
-    sha: e34418ac499d6305c2fb5ad0ed2f6ac998c5f8ca209b4510f7f94242c647e307
+    version: 0.3.34
+    sha: 1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d
   - kind: registry
     name: futures-task
     version: 0.3.33
     sha: b231ed28831efb4a61a08580c4bc233ec56bc009f4cd8f52da2c3cb97df0c109
-  - kind: registry
-    name: futures-timer
-    version: 3.0.4
-    sha: af43fadb8a98512d547e37b4e92e0ced13e205c061b87b4623eff01d918d6968
   - kind: registry
     name: futures-util
     version: 0.3.33

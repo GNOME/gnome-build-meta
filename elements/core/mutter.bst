@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:mutter.git
   track: main
-  ref: 51.1-131-g30405578e2c9bab5b3d1af4ab31bd8d3cea81615
+  ref: 51.1-136-gd444f1eb79a3cb434f76b61cf1789c1daed901b1
 # FIXME: Keep this in sync with the repo until we can use wraps as sources
 # https://gitlab.gnome.org/GNOME/mutter/-/blob/main/subprojects/gvdb.wrap?ref_type=heads
 - kind: git_repo

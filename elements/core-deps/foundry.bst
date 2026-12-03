@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:foundry.git
   track: main
-  ref: 1.2.0-66-ge6e49b3e9df977fe4b01baafe4303d1f1d166221
+  ref: 1.2.0-82-g4cf0a619f70ab218940c0a56faa5c4e1cc727d62
 
 build-depends:
 - (@): include/gcc-for-recc.yml

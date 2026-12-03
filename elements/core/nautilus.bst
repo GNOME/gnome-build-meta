@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:nautilus.git
   track: main
-  ref: 51.0.1-393-gdf2a35d2981fa171bf96164c5f8b6552a545bb29
+  ref: 51.0.1-395-g244bb49cedaee3bfc5318f8b88eec29a48517aec
 # please keep in sync with https://gitlab.gnome.org/GNOME/nautilus/-/blob/main/subprojects/libgxdp.wrap
 - kind: git_repo
   url: gnome:libgxdp.git

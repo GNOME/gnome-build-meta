@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-calculator.git
   track: main
-  ref: 51.1-23-g28f47cc57249b90dfcfb83d5de6e567fbc03fe3b
+  ref: 51.1-24-g2b4c6c17598849c6b10161155c6088980298f53c
 
 build-depends:
 - (@): include/gcc-for-recc.yml

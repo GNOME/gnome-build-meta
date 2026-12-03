@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:at-spi2-core.git
   track: main
-  ref: 2.62.0.1-16-g42a900dbff3f299c49b34b5e6f704ba3c8912b89
+  ref: 2.62.0.1-17-g3455c6d1a234335b3c83d7eb6ce22f9a31b79e2e
 
 build-depends:
 - (@): include/gcc-for-recc.yml

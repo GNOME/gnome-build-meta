@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gdm.git
   track: main
-  ref: 51.0-53-g529333bb23751079e306733aa50c6f96d812a608
+  ref: 51.0-55-g0dd5f8dc8bb0769b870a544e5526a7d79dbb2b59
 - kind: local
   path: files/gdm
   directory: gdm-config

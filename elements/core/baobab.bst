@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:baobab.git
   track: main
-  ref: 50.0-24-g1425e95fa0030f0d4669d438485f00bf0084f481
+  ref: 50.0-25-g84ed1c317d4a13d4c35a53bcba0a7c8e1cd5bdfa
 
 build-depends:
 - (@): include/gcc-for-recc.yml

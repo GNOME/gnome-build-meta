@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-text-editor.git
   track: main
-  ref: 51.0-43-g7fbbb5f6504762ab24fccd52150bc5b1af3daa5b
+  ref: 51.0-45-g6ce04a21f0fbaeef48d0e617dea6db8b43cecde0
 
 build-depends:
 - (@): include/gcc-for-recc.yml
