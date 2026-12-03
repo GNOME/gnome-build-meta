@@ -5,8 +5,8 @@ sources:
   project-id: 5355
   url: webkitgtk:webkitgtk-{version}.tar.xz
   ref:
-    version: 2.54.3
-    sha256sum: 2779c1b46f88762e8400650271ba14452dc4e30b37059981552d8b562b7d0862
+    version: 2.54.4
+    sha256sum: de57254e61b024d60f2a17455c7bcee50722a118f2b623afa0ad42ad1d2c0b6d
 
 build-depends:
 - (@): include/clang-for-recc.yml
