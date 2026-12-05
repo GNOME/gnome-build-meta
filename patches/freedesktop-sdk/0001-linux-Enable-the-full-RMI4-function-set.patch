@@ -1,0 +1,61 @@
+From 3c82487d18226c197925ccdc14e38d51297fe75a Mon Sep 17 00:00:00 2001
+From: Sebastian Wick <sebastian.wick@redhat.com>
+Date: Fri, 05 Dec 2026 13:00:00 +0100
+Subject: [PATCH] linux: Enable the full RMI4 function set
+
+Synaptics touchpads natively speak RMI4 but without the SMBus
+transport they fall back to PS/2 which is unreliable on some
+hardware. Enable RMI4_SMB so the kernel can hand these touchpads
+off to the rmi_smbus driver.
+
+Complete the rest of the function set as well, matching what other
+distributions such as openSUSE enable. All of these only bind when
+a device actually declares the function, so there is no cost or
+risk for hardware without them.
+
+RMI4_F34 is the firmware reflash function: it is required for fwupd
+to update Synaptics RMI4 touchpads via LVFS, which is the only way
+to deliver firmware fixes for these devices on Linux.
+
+RMI4_F54 exposes raw analog sensor data through V4L2, which is
+useful to debug sensing problems, e.g. the TM3625 (fw id 3201855)
+reporting attention interrupts with empty finger data after some
+suspend/resume cycles.
+
+RMI4_F1A and RMI4_F21 support 0D capacitive buttons and pressure
+pads on other RMI4 hardware, and RMI4_SPI is the remaining
+transport.
+---
+ files/linux/fdsdk-config.sh | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git ./files/linux/fdsdk-config.sh ../files/linux/fdsdk-config.sh
+index 820eaacaa..e4b2c971d 100644
+--- ./files/linux/fdsdk-config.sh
++++ ../files/linux/fdsdk-config.sh
+@@ -2056,16 +2056,22 @@ module HID_PLANTRONICS
+ module HID_PLAYSTATION
+ enable PLAYSTATION_FF
+ module HID_PRIMAX
+ module HID_PRODIKEYS
+ module HID_RETRODE
+ module HID_RMI
+ # Touchscreen for OnePlus 6
+ module RMI4_I2C
++module RMI4_SMB
++module RMI4_SPI
++enable RMI4_F1A
++enable RMI4_F21
++enable RMI4_F34
++enable RMI4_F54
+ enable RMI4_F55
+ module HID_ROCCAT
+ module HID_SAITEK
+ module HID_SEMITEK
+ module HID_SENSOR_ACCEL_3D
+ module HID_SENSOR_ALS
+ module HID_SENSOR_DEVICE_ROTATION
+ module HID_SENSOR_GYRO_3D
+--
+2.56.0
+
