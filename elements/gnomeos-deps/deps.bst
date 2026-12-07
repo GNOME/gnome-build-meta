@@ -20,6 +20,7 @@ depends:
 - gnomeos-deps/firewalld.bst
 - gnomeos-deps/flathub-config.bst
 - gnomeos-deps/fprintd.bst
+- gnomeos-deps/geoclue-config.bst
 - gnomeos-deps/gnome-defaultapps.bst
 - gnomeos-deps/hidraw-udev.bst
 - gnomeos-deps/ibus-anthy.bst
