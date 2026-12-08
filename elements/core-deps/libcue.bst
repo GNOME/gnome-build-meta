@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:lipnitsk/libcue.git
   track: 'v*'
-  ref: v2.4.2-0-g659c6340cc1845f88d74f116c46f4903f87c9e33
+  ref: v2.4.4-0-gf08d4ecfbe3c18f1478cae9f74e946731a963de6
 
 build-depends:
 - (@): include/gcc-for-recc.yml

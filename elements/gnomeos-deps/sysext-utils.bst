@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome_gitlab:World/sysext-utils.git
   track: main
-  ref: v0.4.0-1-gb9611d8211d5e03a887a873aa8a912380651d425
+  ref: v0.4.0-3-g0f80fd8bfc2929c65252ec092e9f512acec31f72
 
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-python-setuptools.bst

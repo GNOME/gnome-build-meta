@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:google/woff2.git
   track: '*.*.*'
-  ref: v1.0.2-0-g1bccf208bca986e53a647dfe4811322adb06ecf8
+  ref: v1.0.3-0-g4edca8e204ce91eb79a0d4064a3801c075bb971e
 - kind: patch
   path: patches/woff2/gcc15.patch
 

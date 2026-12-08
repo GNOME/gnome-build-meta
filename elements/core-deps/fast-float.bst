@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:fastfloat/fast_float.git
   track: 'v*'
-  ref: v8.3.3-0-gdbeabeeb3e6791cb96994c2a7a084c36e62ccfb2
+  ref: v9.0.0-0-g7b546290044a3ad1f44ca7a36f42356048cc4f57
 
 build-depends:
 - (@): include/gcc-for-recc.yml

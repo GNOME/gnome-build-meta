@@ -8,7 +8,7 @@ sources:
       track: main
   - channel == "stable":
       track: 1.[0-8][02468].*
-  ref: 1.19.2-102-g73519c296405fbc5bdb2e8077cc63d80b9f906e6
+  ref: 1.19.4-13-g7f83d9ed987b3bc00aeff005cca4ff7df09f635a
 - kind: meson_wrap_git
   url: gnome:libglnx.git
   name: libglnx
