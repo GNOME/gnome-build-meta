@@ -3,7 +3,7 @@ sources:
 - kind: git_repo
   url: gnome:libpeas.git
   track: main
-  ref: 2.2.1-4-geb49b6033fe563d438dbce48ebfb6d5c3c7e7c56
+  ref: 2.2.1-5-ga1bcd4329d4fbadf2c641453821e612a1e4e0034
 
 build-depends:
 - (@): include/gcc-for-recc.yml

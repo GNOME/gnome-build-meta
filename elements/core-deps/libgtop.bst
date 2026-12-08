@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libgtop.git
   track: master
-  ref: 2.41.4-1-g4a82ba23d2c2271609c3a076f53795bbe34cb24f
+  ref: 2.41.5-1-gbe866ab09e0b5b490458652f78dcc83884ee21f8
 
 build-depends:
 - (@): include/gcc-for-recc.yml

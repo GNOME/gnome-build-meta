@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-desktop.git
   track: master
-  ref: 51.0-14-g608f2ace84c2668b174d9993d370959fa0a1ab21
+  ref: 51.0-15-g6a16e56d21f43ef3b996c6c59745805f24612dbe
 - kind: meson_wrap_git
   name: qrcodegen
   url: github:nayuki/QR-Code-generator.git

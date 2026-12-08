@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libpanel.git
   track: main
-  ref: 1.10.4-21-g2ccec37c18b7716034909d2e0712d2548c010cc3
+  ref: 1.10.4-23-g15f32d8c9752434669b096f26dfe5e6ace855c68
 
 build-depends:
 - (@): include/gcc-for-recc.yml

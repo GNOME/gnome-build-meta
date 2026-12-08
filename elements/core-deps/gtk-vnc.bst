@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gtk-vnc.git
   track: master
-  ref: 1.6.0-0-g2be2648accaef73ed2522729035bf31a77f1757d
+  ref: 1.6.1-0-gff32b7b449ef3535096659b9c4860fdd92fa9bf1
 - kind: git_module
   url: gitlab:keycodemap/keycodemapdb.git
   path: subprojects/keycodemapdb

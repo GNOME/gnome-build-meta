@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-color-manager.git
   track: master
-  ref: 3.36.2-103-gfac349033f80676b18a90c6622c3031ae86c651c
+  ref: 3.36.2-106-gf729772f4a24608b7e4154b7efbde811a4f61d0d
 
 build-depends:
 - (@): include/gcc-for-recc.yml

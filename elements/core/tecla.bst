@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:tecla.git
   track: main
-  ref: 51.0-6-gfa8d84e014451ee6f36c4650a6b37d475e1dc5aa
+  ref: 51.0-7-g786b4d0f228fddc29d5265bf18d53565c4f1670b
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:decibels.git
   track: main
-  ref: 49.6.1-62-g188b7cd4c85dc4d6ddc80e65c3529d1cf25ddd11
+  ref: 49.6.1-68-g5f267952675d5990818b965d0c300af470da9bf3
 - kind: npm
   ref:
   - name: '@eslint-community/eslint-utils'

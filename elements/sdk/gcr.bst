@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gcr.git
   track: main
-  ref: 4.4.1-5-gdbf3713ff5c370dce79ca13066b87fd1e86581dd
+  ref: 4.4.1-7-gf54fba95d6590b8d501382fc4edd52965aa3dfec
 
 build-depends:
 - (@): include/gcc-for-recc.yml

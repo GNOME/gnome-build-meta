@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-weather.git
   track: main
-  ref: 50.0-33-gd82a29570a4ae7ef52cba3b4e764a025b15bf1d4
+  ref: 50.0-34-g3562504700f35a5b6ca69c66061736c47eebe885
 - kind: git_module
   url: gnome_gitlab:BrainBlasted/gi-typescript-definitions.git
   path: gi-types

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gweather-locations.git
   track: main
-  ref: 2026.2-19-g505f98f60126756fdd3e002acad7878ee086cb3a
+  ref: 2026.2-20-g28bd3d383a6e31283bd97887b0c19c854b9dede5
 
 build-depends:
 - (@): include/gcc-for-recc.yml

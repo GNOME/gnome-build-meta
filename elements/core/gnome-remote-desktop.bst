@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-remote-desktop.git
   track: main
-  ref: 51.1-1-gf10e0c04914d75b3764dff02709368e1cf2ce03e
+  ref: 51.1-2-g137fc53dc9b2e1573a598f00db697b1900bd5542
 
 build-depends:
 - (@): include/gcc-for-recc.yml

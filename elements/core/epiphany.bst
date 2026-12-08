@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:epiphany.git
   track: main
-  ref: 51.beta-319-g3830416895e4a33b5675ebacf5d5a5efbdd3ec16
+  ref: 51.beta-331-g7b9d7ef7e840b07eb97afd280b8753c3a3f6fd4f
 
 build-depends:
 - (@): include/gcc-for-recc.yml

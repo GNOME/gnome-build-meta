@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libshumate.git
   track: main
-  ref: 1.7.0-14-gfe1adfb2c9713a92dd971304d96eaa4a6420b9c5
+  ref: 1.7.0-15-gbf9567a67b904f34bc9582a619dc36a77aa4fca3
 
 build-depends:
 - (@): include/gcc-for-recc.yml

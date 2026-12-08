@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gdk-pixbuf.git
   track: master
-  ref: 2.44.8-12-gff4acb5b5c9a8ac29667235ec1626c996dec84de
+  ref: 2.44.8-15-g4e73ca2f5f7f5912ba823d39ab8c249111c19803
 
 build-depends:
 - (@): include/gcc-for-recc.yml

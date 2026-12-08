@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-settings-daemon.git
   track: main
-  ref: 51.1-2-gf6c8ac588dbf4555978ac6763486bc5246717845
+  ref: 51.1-4-g1273cd171031ce9b3b08f30ed2e1f6e9ac78be63
 - kind: git_module
   url: gnome:libgnome-volume-control.git
   path: subprojects/gvc

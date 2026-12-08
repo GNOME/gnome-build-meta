@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:manuals.git
   track: main
-  ref: 50.1-37-g317847994220d6debdc9a3d1f31c16756d662b66
+  ref: 50.1-38-g9493f1088f2d8a15efce32014e10413519470ce9
 
 build-depends:
 - (@): include/gcc-for-recc.yml

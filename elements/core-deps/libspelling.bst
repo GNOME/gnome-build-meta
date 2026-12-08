@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libspelling.git
   track: main
-  ref: 0.4.10-44-gf8ff05be7a1d63aa9c4b9ee4f87d919fe5b46377
+  ref: 0.4.10-45-g00b5c1926941a9f6a9bbde584efab72bc880ea86
 
 build-depends:
 - (@): include/gcc-for-recc.yml
