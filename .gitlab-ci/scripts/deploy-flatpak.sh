@@ -27,5 +27,5 @@ flatpak build-update-repo --generate-static-deltas repo/
 
 flat-manager-client --token-file "${REPO_TOKEN_FILE}" create $FLAT_MANAGER_SERVER $FLAT_MANAGER_REPO > build.txt
 flat-manager-client --token-file "${REPO_TOKEN_FILE}" push $(cat build.txt) repo/
-flat-manager-client --token-file "${REPO_TOKEN_FILE}" commit --wait $(cat build.txt)
+flat-manager-client --token-file "${REPO_TOKEN_FILE}" commit --end-of-life="The GNOME 49 runtime is no longer supported as of October 18, 2026. Please ask your application developer to migrate to a supported platform." --wait $(cat build.txt)
 flat-manager-client --token-file "${REPO_TOKEN_FILE}" publish --wait $(cat build.txt)
