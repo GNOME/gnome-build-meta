@@ -6,7 +6,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-disk-utility.git
   track: main
-  ref: 51.beta-65-gddd1e9c7bb38a2cf4f0ba42e30bdef5866b2f32d
+  ref: 51.beta-69-g5559073a0580a70423d851394b5fef46f5dd341d
 - kind: cargo2
   ref:
   - kind: registry

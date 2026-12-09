@@ -2,4 +2,4 @@ sources:
 - kind: git_repo
   url: gnome:sysprof.git
   track: master
-  ref: 51.0-83-g4f4a57c7ac6771f71743d1881b50c2f69c8abb1a
+  ref: 51.0-84-g12d1f53b8dc2c071bfa85a5cd1739156dde4b909
