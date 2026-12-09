@@ -15,7 +15,7 @@ sources:
       exclude:
       - '*-rc*'
   version-guess-pattern: '(\d+)(?:\.(\d+))?'
-  ref: v262-2619-g0d1395f7987acd5f2d70552b6e59ca463294e15d
+  ref: v263-rc2-61-g4208fac918246a24f2d26d1bd86e3e2d3e8a87ec
 
 build-depends:
 - (@): include/gcc-for-recc.yml
@@ -95,6 +95,7 @@ variables:
     -Dusers-gid=100
     -Dbootloader=%{efi}
     -Defi=%{efi}
+    -Defi-secondary-arch=disabled
     -Dfirstboot=true
     -Dntp-servers="%{fallback-ntp-servers}"
     -Ddns-servers="%{fallback-dns-servers}"
