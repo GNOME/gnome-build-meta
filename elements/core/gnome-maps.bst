@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-maps.git
   track: main
-  ref: 51.rc-116-g9b2d07a22e8ac8e0475fe9c25b9eb1054a7ed21a
+  ref: 51.rc-118-g7f4691b75826b83711df3ca38109a1242e682071
 
 build-depends:
 - (@): include/gcc-for-recc.yml
