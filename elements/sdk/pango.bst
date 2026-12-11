@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:pango.git
   track: main
-  ref: 1.58.2-53-g9902da6570a85ad8f2dae49798aebb9107d04985
+  ref: 1.59.0-0-ga9c6ec8cdd188a2cfecd7f2144fb0b4e6c02425e
 
 build-depends:
 - (@): include/gcc-for-recc.yml

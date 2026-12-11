@@ -90,6 +90,7 @@ for dirpath, dirnames, filenames in os.walk('elements'):
 # Please open an issue or MR before adding to the list.
 ignore_elements: List[Tuple[str, str]] = [
     ("gnomeos-deps/bootc.bst", "We have manually overwritten the sources to append .git at a couple github urls"),
+    ("sdk/pango.bst", "main depends on unreleased fontconfig 2.19"),
 ]
 
 def git(*args):
