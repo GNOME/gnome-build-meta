@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:vte.git
   track: master
-  ref: 0.85.0-14-g0c24865e363299e9773c944f8a528fbe196e4798
+  ref: 0.85.0-16-g5b91fc06c3a8f9b729619cbc2e12d3c41f78b6f2
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libgsf.git
   track: master
-  ref: LIBGSF_1_14_61-2-g1866b2ffb1bea90fd00ad1e9a61df6a3cbbe8b52
+  ref: LIBGSF_1_14_61-5-gdfc0963126c59b9aea48d3dbc3f0fde29ffdc31f
 
 build-depends:
 - (@): include/gcc-for-recc.yml
