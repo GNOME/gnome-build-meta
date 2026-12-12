@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:json-glib.git
   track: main
-  ref: 1.10.8-42-gd7dac63c284dcd74e142b19798ba1d58b024d471
+  ref: 1.10.8-45-gd0c2e0eab564816b947244b63992786673f854e4
 
 build-depends:
 - (@): include/gcc-for-recc.yml
