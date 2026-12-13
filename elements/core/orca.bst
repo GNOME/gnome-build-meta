@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:orca.git
   track: main
-  ref: 51.2-135-ge86bcd37b3b51e7b9bbf89d469b2b3571c1f0379
+  ref: 51.2-143-gb05e3f65425d0dfba0ebb6ecdb528e6a3b3d35c1
 
 build-depends:
 - (@): include/gcc-for-recc.yml
