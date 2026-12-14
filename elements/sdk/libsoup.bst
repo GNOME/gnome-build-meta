@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libsoup.git
   track: master
-  ref: 3.8.1-13-ga320c105a94dfb5e050e9cbda8f1450ec12632fd
+  ref: 3.8.2-0-g27fa5759121a68889bc39f598caff3754849ae7a
 
 build-depends:
 - (@): include/gcc-for-recc.yml
