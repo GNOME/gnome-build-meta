@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:calls.git
   track: main
-  ref: v51.1-48-g71738b77473fc057f40a0f49b7325068a544ff90
+  ref: v51.1-50-gfe3a67658f78402f30634326abce781bc61e651f
 - kind: meson_wrap_git
   url: gnome_gitlab:World/Phosh/libcall-ui.git
   name: libcall-ui
