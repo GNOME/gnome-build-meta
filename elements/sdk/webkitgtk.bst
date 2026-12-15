@@ -4,6 +4,9 @@ sources:
 - kind: anitya
   project-id: 5355
   url: webkitgtk:webkitgtk-{version}.tar.xz
+  (?):
+  - channel == "nightly":
+      include-pre-release: true
   ref:
     version: 2.54.6
     sha256sum: 805aa90870a94c22832cf2630acb92af3e9ef7fc8992bc70134c443483d1ca1b
