@@ -8,8 +8,9 @@ sources:
   - channel == "nightly":
       include-pre-release: true
   ref:
-    version: 2.54.6
-    sha256sum: 805aa90870a94c22832cf2630acb92af3e9ef7fc8992bc70134c443483d1ca1b
+    version: 2.55.2
+    sha256sum: 4542a6e722307134628e8e71d8c69854902c0755cf2d33b4377abd7072155d48
+
 build-depends:
 - (@): include/clang-for-recc.yml
 - buildsystems/cmake.bst
