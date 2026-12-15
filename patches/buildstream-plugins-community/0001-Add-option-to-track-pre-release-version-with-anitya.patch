@@ -1,0 +1,52 @@
+From 35f78cfca02421b4e217de09060a75f4f821d6b9 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Tau=20G=C3=A4rtli?= <git@tau.garden>
+Date: Tue, 15 Dec 2026 18:50:35 +0100
+Subject: [PATCH] Add option to track pre-release version with anitya
+
+---
+ .../sources/anitya.py                         | 10 +++-
+ .../testutils/repo/anityarepo.py              | 11 ++--
+ tests/sources/anitya.py                       | 50 +++++++++++++++++++
+ 3 files changed, 67 insertions(+), 4 deletions(-)
+
+diff --git a/src/buildstream_plugins_community/sources/anitya.py b/src/buildstream_plugins_community/sources/anitya.py
+index 80d29b7..eda4786 100644
+--- a/src/buildstream_plugins_community/sources/anitya.py
++++ b/src/buildstream_plugins_community/sources/anitya.py
+@@ -31,6 +31,9 @@ anitya - Track and stage release archives listed by release-monitoring.org
+     # This is primarily useful for alternative Anitya instances and testing.
+     api-url: "https://release-monitoring.org/api/v2/"
+
++    # When enabled, pre-release versions are also considered upon `bst source track`.
++    include-pre-release: true
++
+ The anitya source plugin will allow us to ensure we track the last stable version of sources.
+
+ The best way to figure out the project-id is to go to https://release-monitoring.org/projects/ and find the project you are looking for. You can get the id from its URL.
+@@ -67,6 +70,7 @@ class AnityaSource(Source):
+         "ref",
+         "exclude",
+         "api-url",
++        "include-pre-release",
+     ] + Source.COMMON_CONFIG_KEYS
+
+     def configure(self, node):
+@@ -79,6 +83,7 @@ class AnityaSource(Source):
+         self.url_template = node.get_str("url")
+         self.url_prefix = self.url_template.partition("{")[0]
+         self.exclude = node.get_str_list("exclude", [])
++        self.include_pre_release = node.get_bool("include-pre-release", False)
+
+         self.version = None
+         self.sha256sum = None
+@@ -209,7 +214,10 @@ class AnityaSource(Source):
+                 timeout=60,
+             )
+             response.raise_for_status()
+-            return response.json().get("stable_versions", [])
++            versions_key = (
++                "versions" if self.include_pre_release else "stable_versions"
++            )
++            return response.json().get(versions_key, [])
+         except requests.RequestException as error:
+             raise SourceError(str(error), temporary=True) from error
