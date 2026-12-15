@@ -3,7 +3,7 @@ sources:
 - kind: git_repo
   url: gnome:glib-networking.git
   track: master
-  ref: 2.90.1-18-gc099f2ab096df05a5ec626f83e77142e294fcf01
+  ref: 2.90.1-22-g16b65d823eeb266dbba76f5c6002c1fbe32f379e
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/meson.bst
