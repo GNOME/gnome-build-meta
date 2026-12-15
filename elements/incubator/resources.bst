@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:Incubator/resources.git
   track: main
-  ref: 51.0-133-g84a5f6f1fa0b3f97176803753e5dec3b079390a6
+  ref: 51.0-135-gc65a7ff1c7d34461bff78903708bd5c78be2ca1c
 - kind: cargo2
   ref:
   - kind: registry
