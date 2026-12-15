@@ -8,8 +8,8 @@ sources:
   - channel == "nightly":
       include-pre-release: true
   ref:
-    version: 2.54.4
-    sha256sum: de57254e61b024d60f2a17455c7bcee50722a118f2b623afa0ad42ad1d2c0b6d
+    version: 2.55.1
+    sha256sum: 71963303dc0c2fe39390e41c5240903bde7d97854a5c2ae23c6e39ce1b084d1c
 
 build-depends:
 - (@): include/clang-for-recc.yml
