@@ -18,8 +18,8 @@ fi
 # Setup the token for pushing to the cache
 echo $CACHE_TOKEN >.gitlab-ci/gbm-cache-token
 
-./.gitlab-ci/scripts/generate-buildtream-conf.sh nopush >.gitlab-ci/buildstream-nopush.conf
-./.gitlab-ci/scripts/generate-buildtream-conf.sh >.gitlab-ci/buildstream.conf
+./.gitlab-ci/scripts/generate-buildstream-conf.sh nopush >.gitlab-ci/buildstream-nopush.conf
+./.gitlab-ci/scripts/generate-buildstream-conf.sh >.gitlab-ci/buildstream.conf
 
 # Check that the commit timestamps are increasing, as our version numbers depend on that
 git log --format=%cd --date=unix | sort --check --reverse --numeric-sort
