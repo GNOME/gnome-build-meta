@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:MediaArea/MediaInfoLib.git
   track: v*.*
-  ref: v26.10-0-g153ad67a62172534b401e9d9a5752dc759fff77b
+  ref: v26.12-0-g063ffc875380424b894f5cc6d2781432a43c0113
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:freerdp/freerdp.git
   track: '*.*.*'
-  ref: 3.34.2-0-gf7bb5b712d625c4213db35ec2b3d2688cf971ff7
+  ref: 3.35.0-0-g61927fa6a2a2176434cf9135bb70a0081da05e48
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/cmake.bst

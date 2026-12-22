@@ -5,8 +5,8 @@ sources:
   project-id: 230920
   url: gstreamer:src/gstreamer-editing-services/gst-editing-services-{version}.tar.xz
   ref:
-    version: 1.28.9
-    sha256sum: 23caf8439ba063091da226e7a1774915848105ff47ebdbe7773fffa21a094692
+    version: 1.28.10
+    sha256sum: c3a0deecd43ccf74078c4e04bcbc257ce7a123c2bf0645f2301b9e7270dc4755
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/meson.bst

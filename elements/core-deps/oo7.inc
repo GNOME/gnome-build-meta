@@ -12,7 +12,7 @@ sources:
       - '*alpha*'
       - '*beta*'
       - '*rc*'
-  ref: v0.6.0-alpha-431-g2e197679649a5fac1029f4e55f00627cf68c8488
+  ref: v0.6.0-alpha-433-gbe38822ac08b6fd64c60de1f61dc7921490f2fff
 - kind: cargo2
   ref:
   - kind: registry

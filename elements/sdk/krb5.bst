@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:krb5/krb5.git
   track: "krb5-*.*.*-final"
-  ref: krb5-1.22.3-final-0-gf5bee90a501da6c351b3db46c1ae837b033a714c
+  ref: krb5-1.22.5-final-0-gea4b8614b484807b1923f989c819c2b5d12fb8d0
 - kind: patch_queue
   path: patches/krb5
 

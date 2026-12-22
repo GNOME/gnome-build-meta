@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:MediaArea/ZenLib.git
   track: v*.*.*
-  ref: v0.4.41-0-g894980d3ecbc843d6ac685493f8f2ed5c2b6864c
+  ref: v0.4.42-0-g33c466e2b69b3c076dd0a1a100c8a27b948c5459
 
 build-depends:
 - (@): include/gcc-for-recc.yml

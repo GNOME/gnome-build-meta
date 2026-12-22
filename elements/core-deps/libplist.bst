@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:libimobiledevice/libplist.git
   track: '*.*.*'
-  ref: 2.8.1-0-g678b1a34693b86ae1787fa470dcb7203ffd0ef3f
+  ref: 2.9.0-0-gaae32844f2d4db2e19eab077abe9cc6ce0f6f16e
 
 build-depends:
 - (@): include/gcc-for-recc.yml

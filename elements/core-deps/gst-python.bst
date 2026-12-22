@@ -5,9 +5,8 @@ sources:
   project-id: 230920
   url: gstreamer:src/gst-python/gst-python-{version}.tar.xz
   ref:
-    version: 1.28.9
-    sha256sum: e6ad2658fad5b96d99af72ceec7e48995ff792fbda438d34486d189ce047718a
-
+    version: 1.28.10
+    sha256sum: d38f4cce390e0d4edb756277b99e4ff152c289ef7e99f9e0306021050e33bc6a
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/meson.bst

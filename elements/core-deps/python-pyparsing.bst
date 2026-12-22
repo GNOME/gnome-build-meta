@@ -4,8 +4,8 @@ sources:
 - kind: pypi
   name: pyparsing
   ref:
-    sha256sum: 928ae7e20211f3b6f3915a72f06a0cfd29ab9d24279dd6346b6b1a7146397d36
-    suffix: e4/11/b213bebff182584360cb8d17c72c1677fec5c5c228de439e63bcf8ab1c8f/pyparsing-3.3.3.tar.gz
+    sha256sum: dc235457bb2f8ec8dd7c902195634c4287a65c7a8cd616570a530538299fc260
+    suffix: c7/e0/19c8f1e51bdf2c0d288cf7a626aaec489fe1f523510b9a2844bbbc36b74e/pyparsing-3.3.4.tar.gz
 variables:
   strip-binaries: ''
 

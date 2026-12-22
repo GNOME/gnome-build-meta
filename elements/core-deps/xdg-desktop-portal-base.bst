@@ -43,7 +43,7 @@ sources:
       track: main
   - channel == "stable":
       track: 1.[0-8][02468].*
-  ref: 1.22.0-297-g68809391ea1b66937d932661449a9019ac2fb575
+  ref: 1.22.0-299-g383383e02538af1487e14b9e2acda7a3684bc410
 - kind: meson_wrap_git
   url: gnome:libglnx.git
   name: libglnx

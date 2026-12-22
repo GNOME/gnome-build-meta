@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:libimobiledevice/libtatsu.git
   track: '*.*.*'
-  ref: 1.1.1-0-g726b6fa32fc86d56c9022b260df2de525a444aea
+  ref: 1.2.0-0-ga4b1627ad28e5e959af438fe5b85f9591141ba85
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,8 +4,8 @@ sources:
 - kind: pypi
   name: argcomplete
   ref:
-    sha256sum: 0114d634013e11ac92cc329b3a7d886c3506e98ddc7bb23c99b1782aacc8b8bd
-    suffix: 19/0d/ca63f1b8b706c70590d0a4acc9c3c94ea8ed4dd9c83b4f7af195868abe76/argcomplete-3.8.0.tar.gz
+    sha256sum: 4a5c5e3fa695b75c0d8691c9240d9720c076f22590009f34f3ee5695f8bef138
+    suffix: 81/49/ed5eda857def796df933e7f09e44af15f585408f5baa80fe0415197ff751/argcomplete-3.9.3.tar.gz
 build-depends:
 - freedesktop-sdk.bst:public-stacks/buildsystem-python-flit.bst
 - freedesktop-sdk.bst:components/python3-hatchling.bst

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:simdutf/simdutf.git
   track: 'v*'
-  ref: v9.5.1-0-g9392cd2a86fbf5639facf778f0da6888b19cb90b
+  ref: v9.6.0-0-g63c6779587cefaf043442fb248c594b71557336c
 
 build-depends:
 - (@): include/gcc-for-recc.yml

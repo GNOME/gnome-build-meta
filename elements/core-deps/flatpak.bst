@@ -12,7 +12,7 @@ sources:
 - kind: meson_wrap_git
   url: gnome:libglnx.git
   name: libglnx
-  ref: c18b9671443c4098ee734f04184808632ece154c
+  ref: 2ed30d8a697edb914664ef53e0406fc651a4a611
 - kind: meson_wrap_git
   url: gnome_gitlab:alexl/variant-schema-compiler.git
   name: variant-schema-compiler
