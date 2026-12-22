@@ -4,6 +4,8 @@ sources:
 - kind: git_repo
   url: github:kmscon/kmscon.git
   track: 'v*'
+  exclude:
+  - '*-rc*'
   ref: v10.1.3-0-g690243bc900a5c27d2ac2562514b868fc37ba155
 - kind: local
   path: files/kmscon/80-kmscon.preset

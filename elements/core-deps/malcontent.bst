@@ -4,6 +4,10 @@ sources:
 - kind: git_repo
   url: freedesktop:pwithnall/malcontent.git
   track: "*.*.*"
+  exclude:
+  - '*alpha*'
+  - '*beta*'
+  - '*rc*'
   ref: 0.14.0-0-gd28f6635359d02d1068d8b21fb5810e5074b7903
 - kind: git_module
   url: gnome:gvdb.git
