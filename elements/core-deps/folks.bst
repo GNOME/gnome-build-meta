@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:folks.git
   track: main
-  ref: 0.15.12-18-g9901b07d7fb707f66544463e7e148189b557e32f
+  ref: 0.15.12-19-gfeb88c5cf0f2bfa7cf723531bd0ea2af76a07c59
 
 build-depends:
 - (@): include/gcc-for-recc.yml

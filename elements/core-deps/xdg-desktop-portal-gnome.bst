@@ -4,11 +4,11 @@ sources:
 - kind: git_repo
   url: gnome:xdg-desktop-portal-gnome.git
   track: main
-  ref: 51.0-10-g5026cf3f678c96a4ff5925e1ea8d9ed31e9cc315
+  ref: 51.0-13-gbae15b895154a6d111989163600c10fd59adac20
 - kind: meson_wrap_git
   url: gnome:libgxdp.git
   name: libgxdp
-  ref: df896e3412b749947bc6f62a91a1aac8e6b6d19b
+  ref: 744da20986d9eb766ca494d1729d4d64f8913e46
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-software.git
   track: main
-  ref: 51.1-33-g9798c89f58be3fe00e6fcb088c9909ab18a4a9b4
+  ref: 51.1-34-g9d5367bafe426f99e1fd0243b3ea087ba7181787
 - kind: git_module
   url: gnome_gitlab:mwleeds/gnome-pwa-list.git
   path: subprojects/gnome-pwa-list

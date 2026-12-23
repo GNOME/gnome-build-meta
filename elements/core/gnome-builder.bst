@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-builder.git
   track: main
-  ref: 50.0-98-ga88e828dc09860773b284c6feb21444d973b85ad
+  ref: 50.0-99-gf95d3958ea269ce48b62563b918d214ed5210b53
 
 build-depends:
 - (@): include/gcc-for-recc.yml

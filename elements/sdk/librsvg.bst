@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:librsvg.git
   track: main
-  ref: 2.63.4-17-gc1dd7a14ff7e839fefefc2cdb6a8ff6600754d97
+  ref: 2.63.5-0-g96cfcc3fd91df21ba982117dc8459f293837c908
 - kind: cargo2
   ref:
   - kind: registry

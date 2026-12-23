@@ -2,7 +2,7 @@ sources:
 - kind: git_repo
   url: gnome:glib.git
   track: main
-  ref: 2.91.0-85-gb715f58c3654170c1fe2c542caed215c9f8c6daf
+  ref: 2.91.1-4-ge712095f35f4f4d6398eece956869268b8c7c17c
 - kind: git_module
   url: gnome:gvdb.git
   path: subprojects/gvdb

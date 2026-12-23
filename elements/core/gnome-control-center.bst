@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-control-center.git
   track: main
-  ref: 51.0-159-g535b42f45c94bca813edf29e21ef410899abcf2f
+  ref: 51.0-178-g636312669359ad271317248032734f688c822da2
 - kind: git_module
   url: gnome:libgnome-volume-control.git
   path: subprojects/gvc
@@ -12,7 +12,7 @@ sources:
 - kind: meson_wrap_git
   url: gnome:libgxdp.git
   name: libgxdp
-  ref: df896e3412b749947bc6f62a91a1aac8e6b6d19b
+  ref: 744da20986d9eb766ca494d1729d4d64f8913e46
 
 build-depends:
 - (@): include/gcc-for-recc.yml
