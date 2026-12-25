@@ -1,0 +1,38 @@
+From 79d78bea351e84791808af39afc6c93ab7050a68 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Ignacy=20Kuchci=C5=84ski?= <ignacykuchcinski@gmail.com>
+Date: Fri, 25 Dec 2026 20:32:13 +0100
+Subject: [PATCH] linux: Add missing drivers for USB Type-C Alternate Modes
+
+Currently, USB Type-C HDMI output does not work on some chromebooks,
+such as taniks and lillipup. This is because the kernel configuration is
+missing the `CONFIG_TYPEC_MUX_INTEL_PMC` and `CONFIG_INTEL_SCU_PLATFORM`
+drivers, so enable them.
+
+Related: https://lists.debian.org/debian-kernel/2026/08/msg00377.html
+---
+ files/linux/fdsdk-config.sh | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/files/linux/fdsdk-config.sh b/files/linux/fdsdk-config.sh
+index 5e60cc2da..78e0c671c 100644
+--- a/files/linux/fdsdk-config.sh
++++ b/files/linux/fdsdk-config.sh
+@@ -803,6 +803,7 @@ module TYPEC_FUSB302
+ module TYPEC_TCPM
+ module TYPEC_TPS6598X
+ module TYPEC_MUX_PTN36502
++module TYPEC_MUX_INTEL_PMC
+ 
+ # USB audio
+ module SND_USB_AUDIO
+@@ -2794,6 +2795,7 @@ case "$arch" in
+         module INTEL_IPS
+         module INTEL_PMT_TELEMETRY
+         module INTEL_PMC_CORE
++        module INTEL_SCU_PLATFORM
+         module LG_LAPTOP
+         module LENOVO_YMC
+         module MSI_LAPTOP
+-- 
+2.56.1
+
