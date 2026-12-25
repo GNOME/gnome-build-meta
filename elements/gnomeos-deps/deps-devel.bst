@@ -15,6 +15,7 @@ depends:
 - gnomeos-deps/deviced.bst
 - gnomeos-deps/grcov.bst
 - freedesktop-sdk-extra.bst:components/just.bst
+- freedesktop-sdk-extra.bst:components/ruff.bst
 - freedesktop-sdk-extra.bst:components/swtpm.bst
 - freedesktop-sdk-extra.bst:components/virtiofsd.bst
 - freedesktop-sdk-extra.bst:components/wl-clipboard.bst
