@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-logs.git
   track: master
-  ref: 50.0-59-gda8b8ed479c2d230c87b0398d7ba4277ebb6fbbd
+  ref: 50.0-61-gbaa6a659e2d0aa1f33e9e02c3f6621e83f408851
 
 build-depends:
 - (@): include/gcc-for-recc.yml

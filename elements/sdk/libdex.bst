@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libdex.git
   track: main
-  ref: 1.3.alpha-18-ga19c2dd746abbac54c1b68a4fd71fa0521cedac4
+  ref: 1.3.alpha-20-gc1a043b7126987c69c7f8e62f8840f55585088e3
 
 build-depends:
 - (@): include/gcc-for-recc.yml

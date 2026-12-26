@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:template-glib.git
   track: main
-  ref: 3.40.0-5-g309ea4164a310b390a7b7db89ec16ad1a8615824
+  ref: 3.40.0-6-g63a5e9186cb0a18392e3a7841e402d50c920e12e
 
 build-depends:
 - (@): include/gcc-for-recc.yml

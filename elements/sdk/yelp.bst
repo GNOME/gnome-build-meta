@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:yelp.git
   track: master
-  ref: 49.2-17-ge85d1419ccc6b0fc44c9ca8ea50b2d7ed921e0b6
+  ref: 49.2-21-g297bd0aedbd603b670350c2d77a0ff0901a0dd2e
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gcab.git
   track: master
-  ref: v1.6-86-g36cdf33cef692df357f3117d9da75d38e1b6a3da
+  ref: v1.6-87-g8dc5f50cbc111a05745011dacf4decdd5710b16e
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:dconf-editor.git
   track: master
-  ref: 49.0-61-g003efa0c1efd972b79ae3e450fdb06a09d0dad39
+  ref: 49.0-62-g32f3683529a829c5c3d5a66d9fc527e9ac08a2ce
 
 build-depends:
 - (@): include/gcc-for-recc.yml

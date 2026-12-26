@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:pygobject.git
   track: main
-  ref: 3.59.0-25-g248447e5993f1a8cfab5515431af13c8cf370683
+  ref: 3.59.0-39-g9552e143e6d14eed655ed1287faeb7c685460cca
 - kind: meson_wrap_git
   url: gnome:gobject-introspection-tests.git
   name: gobject-introspection-tests

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-user-share.git
   track: master
-  ref: 48.0-38-g1274bc80a18279b8e68d6e05ecdad2f94383a80a
+  ref: 48.0-39-gbff809e1ce546636fef91077e94acecb923300d2
 - kind: cargo2
   ref:
   - kind: registry

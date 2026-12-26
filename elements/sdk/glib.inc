@@ -2,7 +2,7 @@ sources:
 - kind: git_repo
   url: gnome:glib.git
   track: main
-  ref: 2.91.1-4-ge712095f35f4f4d6398eece956869268b8c7c17c
+  ref: 2.90.1-316-g7f628cebcbb8541a2bb109e64fe31a6b85cec4b8
 - kind: git_module
   url: gnome:gvdb.git
   path: subprojects/gvdb
@@ -37,7 +37,6 @@ public:
         - '%{bindir}/glib-compile-resources'
         - '%{bindir}/glib-genmarshal'
         - '%{bindir}/glib-mkenums'
-        - '%{bindir}/gobject-query'
         - '%{bindir}/gtester'
         - '%{bindir}/gtester-report'
         - '%{datadir}/glib-2.0/codegen'

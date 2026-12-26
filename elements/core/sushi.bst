@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:sushi.git
   track: main
-  ref: 51.0-120-g33517b21396cc21e717ddf3010f97e34f5878ecd
+  ref: 51.0-124-gf4b0a214d7397e3a01075aa4680c0e81e0c088ad
 
 build-depends:
 - (@): include/gcc-for-recc.yml

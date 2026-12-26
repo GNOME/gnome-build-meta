@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-font-viewer.git
   track: main
-  ref: 50.0-53-g3f83f4034b4b5c3e53c916260136d22335088e1f
+  ref: 50.0-54-g56ed96abe2105598a5e97155012830917605ced5
 
 build-depends:
 - (@): include/gcc-for-recc.yml

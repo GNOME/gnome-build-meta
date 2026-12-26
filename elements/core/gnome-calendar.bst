@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-calendar.git
   track: main
-  ref: 51.0-179-g05da7a0c7baf22d2dfd7036579a37a3506363c04
+  ref: 51.0-181-g38961f3ab95327229252cd7f81dc4a6b4d357ae2
 
 build-depends:
 - (@): include/gcc-for-recc.yml

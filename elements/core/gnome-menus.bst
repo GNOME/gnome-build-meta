@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-menus.git
   track: master
-  ref: 3.38.1-16-g2338d7bbe630c231488c4e7f1dd8bf8fa201ba8b
+  ref: 3.38.1-17-g923cc1c32cd10c11352dea8a3dc6442d75693f3f
 
 build-depends:
 - (@): include/gcc-for-recc.yml

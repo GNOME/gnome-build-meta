@@ -4,10 +4,11 @@ sources:
 - kind: git_repo
   url: gnome:calls.git
   track: main
-  ref: v51.1-54-gbf3d9c30c2f8b6bec42cdfdacb78c0f0c0528998
-- kind: meson_wrap_git
+  ref: v51.1-39-g9469d4d29f25586443acca21b9318bdf5153f370
+# Needs to be updated manually until we have a wrap-git plugin
+- kind: git_repo
   url: gnome_gitlab:World/Phosh/libcall-ui.git
-  name: libcall-ui
+  directory: subprojects/libcall-ui
   ref: 3a2044f8e7c45387954ed35d22c6b6309e6751d6
 
 build-depends:
