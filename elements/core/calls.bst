@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:calls.git
   track: main
-  ref: v51.1-39-g9469d4d29f25586443acca21b9318bdf5153f370
+  ref: v51.1-72-g1949e4e8ef8ac692096b993bbb86e8b329272dad
 # Needs to be updated manually until we have a wrap-git plugin
 - kind: git_repo
   url: gnome_gitlab:World/Phosh/libcall-ui.git
@@ -27,6 +27,7 @@ depends:
 - core-deps/gom.bst
 - core-deps/libpeas.bst
 - core-deps/mobile-broadband-provider-info.bst
+- core-deps/NetworkManager.bst
 - core-deps/sofia-sip.bst
 - sdk/gtk.bst
 - sdk/libadwaita.bst
