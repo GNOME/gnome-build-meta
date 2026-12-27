@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:papers.git
   track: main
-  ref: 51.0-60-gfa2031ae97980482f74adb3f924eeb2e1c1d2d51
+  ref: 51.0-61-gb507bf3ab493b108051169c40db6f7beaeca03a2
 - kind: cargo2
   ref:
   - kind: registry

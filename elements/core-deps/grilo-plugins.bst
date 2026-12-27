@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:grilo-plugins.git
   track: master
-  ref: grilo-plugins-0.3.18-22-gb629f98e11a20cb98856f2b416794e239370437c
+  ref: grilo-plugins-0.3.18-23-ge570d53a7f098f15e909899c75e70508bbacd8b3
 
 build-depends:
 - (@): include/gcc-for-recc.yml

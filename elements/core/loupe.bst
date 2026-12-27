@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:loupe.git
   track: main
-  ref: 51.0-43-g7f7283c7f8943544b1f94a332ce03f72bae7ce3b
+  ref: 51.0-44-ge26103550c67c5b09fde826fae911069d2e50480
 - kind: cargo2
 
   ref:

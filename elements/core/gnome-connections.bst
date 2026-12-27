@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-connections.git
   track: master
-  ref: 51.0-25-g0c13ea27c10b4994394c510333c7d5d1fda5c55c
+  ref: 51.0-26-g2c294ab13fb4535e03660f6c94caa69700e010c3
 - kind: git_module
   url: gnome:gtk-frdp.git
   path: subprojects/gtk-frdp

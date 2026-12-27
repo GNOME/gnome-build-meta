@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:simple-scan.git
   track: master
-  ref: 50.0-78-g9971a3f18d7a1cd59bbea7fb309cb5c2a9e15ccb
+  ref: 50.0-79-ga59e368164c3d179fba7e1bf942a64b98d03e459
 
 build-depends:
 - (@): include/gcc-for-recc.yml
