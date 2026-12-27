@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libhandy.git
   track: main
-  ref: 1.8.0-47-g4fba9faa396a6dd1de7e5f33febdb7f9463458e5
+  ref: 1.8.0-48-g6f509a05acb959304e3541b73f322bb82992dd99
 
 build-depends:
 - (@): include/gcc-for-recc.yml

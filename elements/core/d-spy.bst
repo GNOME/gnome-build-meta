@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:d-spy.git
   track: main
-  ref: 50.0-67-gb32a440bcc127caa8c20f3de172319ca683975b6
+  ref: 50.0-69-gb2d1e413720e3ac8c69ee31b56d8b7f3b1e9cc02
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-tour.git
   track: main
-  ref: 50.0-19-g067dcacd28f9aad0dd51314b3d471df10d032c78
+  ref: 50.0-21-gb28e2278740dba3470aa2c1ec2ee706db69612db
 - kind: cargo2
   ref:
   - kind: registry

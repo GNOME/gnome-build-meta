@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:xdg-user-dirs-gtk.git
   track: master
-  ref: 0.16-8-gba89bb1ed509bf0c0f17e505f93f2b5aef010a07
+  ref: 0.16-9-ge3a2f056dadb279a342dc25e5bb45215e9fed0ce
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:evolution-ews.git
   track: master
-  ref: 3.62.0-25-g84a9b186866659dca7939fc6bbe97fb6b64937c3
+  ref: 3.62.0-26-gf33898d096c86011e64e559dae14f481f5fa42c0
 
 build-depends:
 - (@): include/gcc-for-recc.yml
