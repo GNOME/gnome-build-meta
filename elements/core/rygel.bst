@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:rygel.git
   track: master
-  ref: 46.1-19-g9f5d30b8fb5340d2e9eba3927f59b21e05c5de8f
+  ref: 46.1-20-g3d4164b82d35a987cc30d4492c3d283a84eded01
 
 build-depends:
 - (@): include/gcc-for-recc.yml

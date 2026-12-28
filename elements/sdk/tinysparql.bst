@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:tinysparql.git
   track: main
-  ref: 3.12.0-19-g9ed93bd4f0d4032658eebae577c529ec0be25355
+  ref: 3.12.0-20-g57118497ebc4e942ca919729f299d3f2268f4a1a
 # Need to be updated manually until we get a meson wrap source
 - kind: remote
   url: snowballstem:libstemmer_c-3.0.1.tar.gz

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-characters.git
   track: main
-  ref: 51.0-7-g76e058e1fc4ecf8b7053aa87b9c34c81242ef45f
+  ref: 51.0-8-g050f432e9df0fe0726978e122937ded81f01dec4
 
 build-depends:
 - (@): include/gcc-for-recc.yml

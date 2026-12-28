@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-system-monitor.git
   track: main
-  ref: 51.1-17-gf428c39f9b6ae8beb1054bea907c1cc7883446b9
+  ref: 51.1-18-g7b8770b352d4511268c43354133923f594b5e649
 
 build-depends:
 - (@): include/gcc-for-recc.yml

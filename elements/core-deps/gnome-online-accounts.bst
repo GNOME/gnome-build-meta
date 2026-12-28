@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-online-accounts.git
   track: master
-  ref: 3.58.1-22-g40babfd5c12a31104c19b42cc5531d760d9ac6a7
+  ref: 3.58.1-23-g102db977fbbe26a8bc51fd36e63878e8eff74be4
 
 build-depends:
 - (@): include/gcc-for-recc.yml

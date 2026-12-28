@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:mutter.git
   track: main
-  ref: 51.1-155-g98157ddb536a98c3d4b5a03c7d13bf4496412c3f
+  ref: 51.1-156-g6d3c12c6f6ee1254724469fb0dd99f512d7fd55b
 - kind: meson_wrap_git
   url: gnome:gvdb.git
   name: gvdb

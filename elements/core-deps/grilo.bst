@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:grilo.git
   track: master
-  ref: grilo-0.3.19-15-ge5d211ce7c13a4e5519ebfba961b5fc8bc7b469c
+  ref: grilo-0.3.19-16-g2642b4a24b74860abf4a61c48d1f5f3e9d7dd4d8
 
 build-depends:
 - (@): include/gcc-for-recc.yml

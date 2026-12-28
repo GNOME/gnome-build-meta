@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:localsearch.git
   track: main
-  ref: 3.12.0-45-gaf05f14678cdaa15e02738ef261ff6bbbdf1f812
+  ref: 3.12.0-46-g8868abfb4a933dc52735aa6773d09f24dbe5a82b
 
 build-depends:
 - (@): include/gcc-for-recc.yml

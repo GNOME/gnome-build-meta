@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libsecret.git
   track: main
-  ref: 0.21.8.2-11-gd175c90eb59dd72fccd8ac92abff179aa827ecd8
+  ref: 0.21.8.2-12-gb190434eb4b766f2d207d60595ea8be5325bf9ca
 
 build-depends:
 - (@): include/gcc-for-recc.yml

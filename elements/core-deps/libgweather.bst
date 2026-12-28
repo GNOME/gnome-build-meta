@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:libgweather.git
   track: main
-  ref: 4.6.0-12-gd148142cdfb0e4220667ebf00699fb213f6a882e
+  ref: 4.6.0-13-g765c99a14b76344ca644dfc5bdd459643fd75773
 
 build-depends:
 - (@): include/gcc-for-recc.yml

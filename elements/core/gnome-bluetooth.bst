@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-bluetooth.git
   track: master
-  ref: 47.1-129-gbba2f76721a91bcefca3443e30650994a42915a8
+  ref: 47.1-130-g158fe710b368dd36658d0d30515d239ef5257297
 
 build-depends:
 - (@): include/gcc-for-recc.yml
