@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gvfs.git
   track: master
-  ref: 1.62.0-49-ge1ce3a75e5e6ba62698ef1dc148cc7717adb7528
+  ref: 1.62.0-50-ga18a487aac2b571bd39d2a08cb84bc0f0a474646
 
 build-depends:
 - (@): include/gcc-for-recc.yml

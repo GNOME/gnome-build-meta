@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-shell.git
   track: main
-  ref: 51.1-114-ge56996d73f0fbd908b8002fc4b142c8ac4b5bbd7
+  ref: 51.1-115-g4a7938d351c4914163c6484ba437dad4a5980f33
 - kind: meson_wrap_git
   url: gnome:libgnome-volume-control.git
   name: gvc

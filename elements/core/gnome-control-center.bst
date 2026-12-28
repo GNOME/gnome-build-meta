@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-control-center.git
   track: main
-  ref: 51.0-185-g60ae14d99f4a89dec10530696e882da17092c017
+  ref: 51.0-186-g17364feda1bb401e56e0fbd90c0e1a7bd5ff3578
 - kind: git_module
   url: gnome:libgnome-volume-control.git
   path: subprojects/gvc
