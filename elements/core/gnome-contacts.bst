@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-contacts.git
   track: main
-  ref: 51.0-24-g55e4b16bb259c61480156fc6a3c6341e27f4bc69
+  ref: 51.0-25-gee3213b6584618c5a2e1e5210cefc9321b4155f5
 
 build-depends:
 - (@): include/gcc-for-recc.yml

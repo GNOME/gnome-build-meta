@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:xdg-desktop-portal-gnome.git
   track: main
-  ref: 51.0-16-g39e999f2fc7c7f9f31286406d7992d48e785b096
+  ref: 51.0-18-g9d080b32facf4061828fe6abe16005575c3f01f7
 - kind: meson_wrap_git
   url: gnome:libgxdp.git
   name: libgxdp

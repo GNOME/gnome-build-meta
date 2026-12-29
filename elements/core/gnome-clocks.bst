@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gnome-clocks.git
   track: master
-  ref: 51.0-11-ga489e8bb96933ac3c0b365c54f3c45ef32a1c96a
+  ref: 51.0-12-g25732ce1a3f2bbbd37d92c32f0a87a9400848142
 
 build-depends:
 - (@): include/gcc-for-recc.yml

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gtk-doc.git
   track: master
-  ref: 1.37.1-4-g94c3d1a78a569cb336b96b0b761885be1d375c28
+  ref: 1.37.1-5-g104d58ba7bbf835e524798df8eb04f9477632ff8
 
 build-depends:
 - buildsystems/meson.bst
