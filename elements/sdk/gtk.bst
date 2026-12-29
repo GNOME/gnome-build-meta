@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:gtk.git
   track: main
-  ref: 4.25.1-262-g3783f10e0888d6cd3137ca8ded3d8558c5b25088
+  ref: 4.25.1-264-g4981cddcb01f0b578f8344a204d0d553f0790d85
 
 build-depends:
 - (@): include/gcc-for-recc.yml

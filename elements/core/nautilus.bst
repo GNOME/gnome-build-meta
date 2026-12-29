@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:nautilus.git
   track: main
-  ref: 51.0.1-476-g891b5b3d0b2c483605f88c103618c0c3add21d97
+  ref: 51.0.1-477-gf2185349f97beee15ef6803c9b85503cadec222a
 - kind: meson_wrap_git
   url: gnome:libgxdp.git
   ref: 528966b82cfb8c276319aa1436d424b949a274e0

@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:phodav.git
   track: master
-  ref: v3.2-13-gfd1b4b180f160cbf637d6f95642e46f7c1e9aba7
+  ref: v3.2-17-g3cc1965dee4f2b0a392f407f06aa86086b807b5f
 
 build-depends:
 - (@): include/gcc-for-recc.yml
