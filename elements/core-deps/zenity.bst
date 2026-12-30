@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:zenity.git
   track: master
-  ref: 4.4.beta-14-gd7f56b7618d9244b0510e2c864c92af0681bc247
+  ref: 4.4.rc-0-g88a4de53b6a1e4dc773d5c19e81449f296a05dab
 
 build-depends:
 - (@): include/gcc-for-recc.yml
