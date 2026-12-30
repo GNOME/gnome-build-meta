@@ -3,7 +3,7 @@ sources:
 - kind: git_repo
   url: gnome:adwaita-icon-theme.git
   track: master
-  ref: 51.0-5-g2066120e58cf17939ac337dccfc1b67047dd19e3
+  ref: 51.0-7-ga71ffae0f17ad79d00a693513e0f75a00235e82f
 build-depends:
 - (@): include/gcc-for-recc.yml
 - buildsystems/meson.bst
