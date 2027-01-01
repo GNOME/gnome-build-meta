@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:rrthomas/enchant.git
   track: "v*.*.*"
-  ref: v2.8.22-0-g94b02517188f0452b780d14dbd74f45e4acf7755
+  ref: v2.8.23-0-gb05d12edaa055b89dd365146548fba04fd4f550f
 - kind: git_module
   path: gnulib
   url: savannah:gnulib.git

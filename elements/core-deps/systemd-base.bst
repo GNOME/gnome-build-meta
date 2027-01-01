@@ -15,7 +15,7 @@ sources:
       exclude:
       - '*-rc*'
   version-guess-pattern: '(\d+)(?:\.(\d+))?'
-  ref: v263-350-g9292a07a2ce9bdf682373aba7c9bb3d54acff1e0
+  ref: v263-524-g55b44f17c7c84343ca77d55bc65edcc1b954c637
 
 build-depends:
 - (@): include/gcc-for-recc.yml

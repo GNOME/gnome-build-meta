@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github_files:martinpitt/umockdev.git
   track: '*.*.*'
-  ref: 0.20.0-0-g73f1a1f4e9343c698edca531b4fd0db673ad0635
+  ref: 0.21.0-0-gfbb25c7ec8d8e82c7766be77b0e5660f7a2e1581
 
 build-depends:
 - (@): include/gcc-for-recc.yml

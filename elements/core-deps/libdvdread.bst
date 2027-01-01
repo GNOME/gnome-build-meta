@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: videolan:libdvdread.git
   track: '*.*.*'
-  ref: 7.1.1-0-g8e43bfea6cc731f48902ce55e41c540b497b6a84
+  ref: 7.1.2-0-g2fc7557656c640989cbf4481342c7a0c1358c12c
 
 build-depends:
 - (@): include/gcc-for-recc.yml

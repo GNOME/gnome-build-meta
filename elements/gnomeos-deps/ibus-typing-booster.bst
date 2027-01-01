@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:mike-fabian/ibus-typing-booster.git
   track: '*.*'
-  ref: 2.31.7-0-g85189e3c6774f961d51557b2e6b1f09448d0ff07
+  ref: 2.31.8-0-gf3a15d14b338350ea898f59a6c6012a789b233ca
 
 build-depends:
 - (@): include/gcc-for-recc.yml

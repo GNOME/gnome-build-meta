@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: github:libimobiledevice/libimobiledevice-glue.git
   track: '*.*.*'
-  ref: 1.3.3-0-gecc0f1ba4fca96f3d7ef060b6c53f2e0bcfe829f
+  ref: 1.4.0-0-g7d99a4d752caa6e3554d8337b010ca959256dce1
 
 build-depends:
 - (@): include/gcc-for-recc.yml
