@@ -4,7 +4,7 @@ sources:
 - kind: git_repo
   url: gnome:calls.git
   track: main
-  ref: v51.1-98-gac6b52ec20cef2e56ba739e863ee369c55eb3ea9
+  ref: v51.1-113-g79113a38ae9d72d90ead4c6c59c0dcc5787a370c
 # Needs to be updated manually until we have a wrap-git plugin
 - kind: git_repo
   url: gnome_gitlab:World/Phosh/libcall-ui.git
